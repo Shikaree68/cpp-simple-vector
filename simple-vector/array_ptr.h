@@ -3,6 +3,7 @@
 #include <cassert>
 #include <cstdlib>
 #include <algorithm>
+#include <utility>
 
 template <typename Type>
 class ArrayPtr {
