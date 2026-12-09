@@ -2,6 +2,7 @@
 
 # cpp-simple-vector
 
+[![CI](https://github.com/Shikaree68/cpp-simple-vector/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp-simple-vector/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Учебная реализация динамического массива `SimpleVector<T>` без
